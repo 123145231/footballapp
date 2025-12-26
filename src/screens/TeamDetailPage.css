@@ -1,0 +1,267 @@
+.container {
+    flex: 1;
+    background-color: #f8f8f8; /* Light gray background */
+}
+
+.header {
+    flex-direction: row;
+    align-items: center;
+    padding: 15px;
+    background-color: #fff; /* White background for header */
+    border-bottom-width: 1px;
+    border-bottom-color: #eee;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+}
+
+.headerText {
+    flex: 1;
+}
+
+.teamName {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.teamCountry {
+    font-size: 14px;
+    color: #666;
+}
+
+.tabContainer {
+    flex-direction: row;
+    background-color: #fff; /* White background for tabs */
+    border-bottom-width: 1px;
+    border-bottom-color: #eee;
+}
+
+.tabButton {
+    flex: 1;
+    padding-vertical: 15px;
+    align-items: center;
+    justify-content: center;
+    border-bottom-width: 2px;
+    border-bottom-color: transparent; /* Default no underline */
+}
+
+.activeTabButton {
+    border-bottom-color: #007AFF; /* Blue underline for active tab */
+}
+
+.tabText {
+    font-size: 16px;
+    color: #666; /* Gray text for inactive tabs */
+}
+
+.activeTabText {
+    color: #007AFF; /* Blue text for active tab */
+    font-weight: bold;
+}
+
+.tabContent {
+    flex: 1;
+    padding: 15px;
+}
+
+.section {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    shadow-color: #000;
+    shadow-offset: 0px 1px;
+    shadow-opacity: 0.1;
+    shadow-radius: 2px;
+    elevation: 2;
+}
+
+.sectionTitle {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.seeMoreButton {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding-vertical: 10px;
+}
+
+.seeMoreText {
+    color: #007AFF;
+    margin-right: 5px;
+}
+
+.tableHeader {
+    flex-direction: row;
+    border-bottom-width: 1px;
+    border-bottom-color: #eee;
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+}
+
+.tableHeaderText {
+    flex: 1;
+    font-weight: bold;
+    font-size: 12px;
+    text-align: center;
+    color: #666;
+}
+
+.tableRow {
+    flex-direction: row;
+    padding-vertical: 5px;
+    align-items: center;
+}
+
+.tableCell {
+    flex: 1;
+    font-size: 12px;
+    text-align: center;
+}
+
+.teamColumn {
+    flex: 3; /* Give more space for team name */
+    text-align: left;
+}
+
+.pointsCell {
+    font-weight: bold;
+}
+
+.filterContainer {
+    flex-direction: row;
+    margin-bottom: 15px;
+    justify-content: center; /* Center filters */
+}
+
+.filterButton {
+    padding-horizontal: 20px;
+    padding-vertical: 8px;
+    border-radius: 20px;
+    background-color: #eee; /* Light gray background for inactive filters */
+    margin-horizontal: 5px;
+}
+
+.activeFilterButton {
+    background-color: #007AFF; /* Blue background for active filter */
+}
+
+.filterText {
+    color: #333; /* Dark text for inactive filters */
+}
+
+.activeFilterText {
+    color: #fff; /* White text for active filter */
+    font-weight: bold;
+}
+
+.seasonMatchCard {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    shadow-color: #000;
+    shadow-offset: 0px 1px;
+    shadow-opacity: 0.1;
+    shadow-radius: 2px;
+    elevation: 2;
+}
+
+.seasonMatchRow {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.seasonMatchInfo {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding-top: 5px;
+    border-top-width: 1px;
+    border-top-color: #eee;
+}
+
+.formationContainer {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.formationText {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.field {
+    background-color: #4CAF50; /* Green field color */
+    width: 100%;
+    aspect-ratio: 0.7; /* Adjust aspect ratio as needed */
+    border-radius: 8px;
+    position: relative; /* Needed for absolute positioning of players */
+    border-width: 1px;
+    border-color: #fff;
+}
+
+.playerDot {
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    width: 40px; /* Adjust size */
+    height: 40px;
+    border-radius: 20px;
+    background-color: red; /* Example color */
+    border-width: 1px;
+    border-color: #fff;
+}
+
+.playerDotNumber {
+    color: #fff;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.playerDotName {
+    color: #fff;
+}
+
+.playerListSection {
+    padding: 15px;
+}
+
+.playerListItem {
+    flex-direction: row;
+    justify-content: space-between;
+    padding-vertical: 8px;
+    border-bottom-width: 1px;
+    border-bottom-color: #eee;
+}
+
+.playerListNumber {
+    font-size: 16px;
+    font-weight: bold;
+    width: 30px;
+}
+
+.playerListName {
+    font-size: 16px;
+    flex: 1;
+    margin-left: 10px;
+}
+
+.playerListPosition {
+    font-size: 14px;
+    color: #666;
+    width: 40px;
+    text-align: right;
+}
