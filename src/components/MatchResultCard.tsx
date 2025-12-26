@@ -110,13 +110,13 @@ const MatchResultCard: React.FC<MatchResultCardProps> = ({ fixture }) => {
             </View>
             <View style={styles.scoreboardContainer}>
                 <View style={styles.teamContainer}>
-                    {fixture.homeTeam.crest ? (
+                    {fixture.homeTeam && fixture.homeTeam.crest ? (
                         <Image
                             source={{ uri: fixture.homeTeam.crest }}
                             style={styles.teamLogo}
                         />
                     ) : null}
-                    <Text style={styles.teamName}>{fixture.homeTeam.name}</Text>
+                    <Text style={styles.teamName}>{fixture.homeTeam?.name || "N/A"}</Text>
                 </View>
                 <View style={styles.scoreContainer}>
                     <Text style={styles.score}>
@@ -125,29 +125,26 @@ const MatchResultCard: React.FC<MatchResultCardProps> = ({ fixture }) => {
                     </Text>
                 </View>
                 <View style={styles.teamContainer}>
-                    {fixture.awayTeam.crest ? (
+                    {fixture.awayTeam && fixture.awayTeam.crest ? (
                         <Image
                             source={{ uri: fixture.awayTeam.crest }}
                             style={styles.teamLogo}
                         />
                     ) : null}
-                    <Text style={styles.teamName}>{fixture.awayTeam.name}</Text>
+                    <Text style={styles.teamName}>{fixture.awayTeam?.name || "N/A"}</Text>
                 </View>
-            </View>{fixture.status !== "LIVE" && fixture.status !== "IN_PLAY" && (
+            </View>
+            {fixture.status !== "LIVE" && fixture.status !== "IN_PLAY" && (
                 <Text style={styles.matchDate}>
-                    {fixture.status !== "LIVE" && fixture.status !== "IN_PLAY" && (
-                        <Text style={styles.matchDate}>
-                            {fixture.status === "TIMED" || fixture.status === "SCHEDULED"
-                                ? new Date(fixture.utcDate).toLocaleString('vi-VN', {
-                                    day: '2-digit',
-                                    month: '2-digit',
-                                    year: 'numeric',
-                                    hour: '2-digit',
-                                    minute: '2-digit'
-                                })
-                                : new Date(fixture.utcDate).toLocaleDateString()}
-                        </Text>
-                    )}
+                    {fixture.status === "TIMED" || fixture.status === "SCHEDULED"
+                        ? new Date(fixture.utcDate).toLocaleString('vi-VN', {
+                            day: '2-digit',
+                            month: '2-digit',
+                            year: 'numeric',
+                            hour: '2-digit',
+                            minute: '2-digit'
+                        })
+                        : new Date(fixture.utcDate).toLocaleDateString()}
                 </Text>
             )}
         </TouchableOpacity>

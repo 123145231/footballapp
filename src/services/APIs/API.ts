@@ -12,7 +12,7 @@ import {
 } from "@/src/components/Comments";
 import { Platform } from "react-native";
 
-const API_BASE_URL = "http://192.168.31.175:8000";
+const API_BASE_URL = "http://172.20.10.5:8000";
 // const MMKV = new MMKVStorage.Loader().initialize();
 const apiClient: AxiosInstance = axios.create({
   baseURL: API_BASE_URL,

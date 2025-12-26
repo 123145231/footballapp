@@ -64,8 +64,8 @@ const LoginScreen = () => {
   }, []);
 
   // State to store email/password
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
+  const [email, setEmail] = useState("Ptai2603030@gmail.com");
+  const [password, setPassword] = useState("Trung123@");
   const [loading, setLoading] = useState(false);
   const [passwordVisible, setPasswordVisible] = useState(false);
 
